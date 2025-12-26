@@ -39,3 +39,4 @@ The controller follows a hierarchical structure:
 ├── Instructions/
 ├── README.md
 
+# Fully-Actuated-Hexrotor-Simulink-Controller
