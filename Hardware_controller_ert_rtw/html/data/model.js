@@ -1,1 +1,0 @@
-var modelInfo = {model:"Hardware_controller"};var modelHierarchy=[{model:"Hardware_controller",relativePath:"_internal.html",parent:"null"},];var AddCode = true;var ProtectedModel = false;
